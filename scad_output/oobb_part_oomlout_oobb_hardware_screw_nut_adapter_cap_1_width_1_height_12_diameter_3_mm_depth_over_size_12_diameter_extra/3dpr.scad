@@ -1,0 +1,14 @@
+$fn = 50;
+
+difference() {
+	union() {
+		translate(v = [0, 0, -5.0]) {
+			cylinder(h = 5, r = 10.0);
+		}
+	}
+	union() {
+		#translate(v = [0, 0, -5.0]) {
+			cylinder(h = 3, r1 = 6.075, r2 = 5.925);
+		}
+	}
+}

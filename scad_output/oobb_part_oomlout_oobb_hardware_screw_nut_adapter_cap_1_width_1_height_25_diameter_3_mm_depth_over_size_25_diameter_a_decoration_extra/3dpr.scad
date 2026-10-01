@@ -3,7 +3,7 @@ $fn = 50;
 difference() {
 	union() {
 		translate(v = [0, 0, -5.0]) {
-			cylinder(h = 5, r = 14.5);
+			cylinder(h = 5, r = 16.5);
 		}
 	}
 	union() {
