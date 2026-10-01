@@ -477,8 +477,8 @@ def get_cap_outside(thing, **kwargs):
 
     diam = extra.split("_mm_diameter")[0]
     
-    depth_top = 2
-    radius_extra = 4/1
+    depth_top = 1
+    radius_extra = 1/1
 
     clear = 0.075
     #clear = 1
@@ -521,7 +521,7 @@ def get_cap_outside(thing, **kwargs):
         text = ""    
         font = "Webdings"
         size = 30
-        dep = 2
+        dep = 0.5
         text = ""
         pos1 = copy.deepcopy(pos)
         if "heart" in decoration:
@@ -555,7 +555,7 @@ def get_cap_outside(thing, **kwargs):
         p3["type"] = "negative"
         p3["shape"] = f"oobb_text"
         p3["text"] = text
-        dep = 1
+        dep = 0.5
         p3["depth"] = dep
         p3["size"] = size
         p3["font"] = font
