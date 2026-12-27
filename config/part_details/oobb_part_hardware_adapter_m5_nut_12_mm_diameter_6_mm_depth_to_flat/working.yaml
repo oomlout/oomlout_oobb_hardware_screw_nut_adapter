@@ -1,0 +1,38 @@
+kind: adapter
+code: m5_nut
+title: M5 nut / flat
+fastener: M5 nut
+legacy: m5_nut
+archive: oobb_part_oomlout_oobb_hardware_screw_nut_adapter_adapter_1_width_1_height_12_diameter_4_5_mm_depth_m5_nut_12_mm_diameter_to_flat_extra
+mount: to_flat
+diameter: 12
+depth: 6
+body_depth: 6
+bore_radius: 2.75
+seat_radius: 4.8468
+seat_depth: 4.2
+fastener_type: nut
+sleeve_diameter: 5.75
+sleeve_depth: 0
+overhang: true
+bridge_layer: 0.2
+matching_cap: oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+note: Print with the hex pocket on the bed. Two bridge layers close the seat around the bore. Centre by
+  hand over an M6 clearance hole. The bore leaves too little wall for a 5.75 mm sleeve.
+taxonomy:
+- oobb
+- part
+- hardware_adapter
+- m5_nut
+- 12_mm_diameter
+- 6_mm_depth
+- to_flat
+printed_pieces:
+- index: 1
+  role: adapter
+  quantity: 1
+  slot: 1
+  plate: 1
+  name: M5 nut / flat
+  source: 3dpr
+  step: 1

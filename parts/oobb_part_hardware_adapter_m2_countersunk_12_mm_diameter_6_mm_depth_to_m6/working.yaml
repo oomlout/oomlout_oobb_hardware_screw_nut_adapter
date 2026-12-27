@@ -1,0 +1,225 @@
+bip_39_2_word_array:
+- trap
+- various
+bip_39_2_word_no_space: trapvarious
+bip_39_2_word_space: trap various
+bip_39_2_word_underscore: trap_various
+bip_39_3_word_array:
+- trap
+- various
+- all
+bip_39_3_word_no_space: trapvariousall
+bip_39_3_word_space: trap various all
+bip_39_3_word_underscore: trap_various_all
+bip_39_4_word_array:
+- trap
+- various
+- all
+- certain
+bip_39_4_word_no_space: trapvariousallcertain
+bip_39_4_word_space: trap various all certain
+bip_39_4_word_underscore: trap_various_all_certain
+bip_39_full_array:
+- trap
+- various
+- all
+- certain
+- sail
+- midnight
+- unhappy
+- blouse
+- winner
+- parade
+- thrive
+- board
+bip_39_full_no_space: trapvariousallcertainsailmidnightunhappyblousewinnerparadethriveboard
+bip_39_full_space: trap various all certain sail midnight unhappy blouse winner parade
+    thrive board
+bip_39_full_underscore: trap_various_all_certain_sail_midnight_unhappy_blouse_winner_parade_thrive_board
+directory: parts/oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_6_mm_depth_to_m6
+id: oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_6_mm_depth_to_m6
+id_no_class: oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_6_mm_depth_to_m6
+id_no_size: oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_6_mm_depth_to_m6
+id_no_type: oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_6_mm_depth_to_m6
+link_github: https://github.com/oomlout/oomlout_oobb_hardware_screw_nut_adapter/tree/main/parts/oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_6_mm_depth_to_m6
+link_main: https://github.com/oomlout/oomlout_oobb_hardware_screw_nut_adapter/tree/main/parts/oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_6_mm_depth_to_m6
+link_redirect: https://github.com/oomlout/oomlout_oobb_hardware_screw_nut_adapter/tree/main/parts/oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_6_mm_depth_to_m6
+md5: e75e301992dbe318fb50c1fbf403848c
+md5_10: e75e301992
+md5_10_upper: E75E301992
+md5_5: e75e3
+md5_5_upper: E75E3
+md5_6: e75e30
+md5_6_alpha: 90zsgo
+md5_6_alpha_legacy: 90zsg
+md5_6_alpha_upper: 90ZSGO
+md5_6_upper: E75E30
+name: Oobb Part Hardware Adapter M2 Countersunk 12 Mm Diameter 6 Mm Depth To M6
+name_no_class: Oobb Part Hardware Adapter M2 Countersunk 12 Mm Diameter 6 Mm Depth
+    To M6
+name_no_size: Oobb Part Hardware Adapter M2 Countersunk 12 Mm Diameter 6 Mm Depth
+    To M6
+name_no_type: Oobb Part Hardware Adapter M2 Countersunk 12 Mm Diameter 6 Mm Depth
+    To M6
+name_proper: M2 countersunk / M6 sleeve
+name_space: oobb part hardware adapter m2 countersunk 12 mm diameter 6 mm depth to
+    m6
+name_upper: OOBB PART HARDWARE ADAPTER M2 COUNTERSUNK 12 MM DIAMETER 6 MM DEPTH TO
+    M6
+oobb_details:
+    archive: oobb_part_oomlout_oobb_hardware_screw_nut_adapter_adapter_1_width_1_height_12_diameter_3_mm_depth_m2_12_mm_diameter_to_m6_bolt_extra
+    body_depth: 3
+    bore_radius: 1.35
+    bridge_layer: 0.2
+    code: m2_countersunk
+    depth: 6
+    diameter: 12
+    fastener: M2 countersunk
+    fastener_type: countersunk
+    kind: adapter
+    legacy: m2
+    matching_cap: oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+    mount: to_m6
+    note: Print with the sleeve pointing up.
+    oobb_type: adapter
+    overhang: true
+    printed_pieces:
+    -   index: 1
+        name: M2 countersunk / M6 sleeve
+        plate: 1
+        quantity: 1
+        role: adapter
+        slot: 1
+        source: 3dpr
+        step: 1
+    run_scad: true
+    run_solidcraft: false
+    seat_depth: 0.85
+    seat_radius: 3
+    sleeve_depth: 3
+    sleeve_diameter: 5.75
+    taxonomy:
+    - oobb
+    - part
+    - hardware_adapter
+    - m2_countersunk
+    - 12_mm_diameter
+    - 6_mm_depth
+    - to_m6
+    title: M2 countersunk / M6 sleeve
+oomp_key: oomp_oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_6_mm_depth_to_m6
+project_name: oomlout_oobb_hardware_screw_nut_adapter
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: hardware_adapter
+taxonomy_3_capital: Hardware Adapter
+taxonomy_3_first_letter: h
+taxonomy_3_first_letter_upper: H
+taxonomy_3_length_1: h
+taxonomy_3_length_2: ha
+taxonomy_3_length_3: har
+taxonomy_3_length_4: hard
+taxonomy_3_length_5: hardw
+taxonomy_3_upper: HARDWARE_ADAPTER
+taxonomy_3_upper_length_1: H
+taxonomy_3_upper_length_2: HA
+taxonomy_3_upper_length_3: HAR
+taxonomy_3_upper_length_4: HARD
+taxonomy_3_upper_length_5: HARDW
+taxonomy_4: m2_countersunk
+taxonomy_4_capital: M2 Countersunk
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: m2
+taxonomy_4_length_3: m2_
+taxonomy_4_length_4: m2_c
+taxonomy_4_length_5: m2_co
+taxonomy_4_upper: M2_COUNTERSUNK
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: M2
+taxonomy_4_upper_length_3: M2_
+taxonomy_4_upper_length_4: M2_C
+taxonomy_4_upper_length_5: M2_CO
+taxonomy_5: 12_mm_diameter
+taxonomy_5_capital: 12 mm Diameter
+taxonomy_5_first_letter: '1'
+taxonomy_5_first_letter_upper: '1'
+taxonomy_5_length_1: '1'
+taxonomy_5_length_2: '12'
+taxonomy_5_length_3: '12_'
+taxonomy_5_length_4: 12_m
+taxonomy_5_length_5: 12_mm
+taxonomy_5_upper: 12_MM_DIAMETER
+taxonomy_5_upper_length_1: '1'
+taxonomy_5_upper_length_2: '12'
+taxonomy_5_upper_length_3: '12_'
+taxonomy_5_upper_length_4: 12_M
+taxonomy_5_upper_length_5: 12_MM
+taxonomy_6: 6_mm_depth
+taxonomy_6_capital: 6 mm Depth
+taxonomy_6_first_letter: '6'
+taxonomy_6_first_letter_upper: '6'
+taxonomy_6_length_1: '6'
+taxonomy_6_length_2: '6_'
+taxonomy_6_length_3: 6_m
+taxonomy_6_length_4: 6_mm
+taxonomy_6_length_5: 6_mm_
+taxonomy_6_upper: 6_MM_DEPTH
+taxonomy_6_upper_length_1: '6'
+taxonomy_6_upper_length_2: '6_'
+taxonomy_6_upper_length_3: 6_M
+taxonomy_6_upper_length_4: 6_MM
+taxonomy_6_upper_length_5: 6_MM_
+taxonomy_7: to_m6
+taxonomy_7_capital: To M6
+taxonomy_7_first_letter: t
+taxonomy_7_first_letter_upper: T
+taxonomy_7_length_1: t
+taxonomy_7_length_2: to
+taxonomy_7_length_3: to_
+taxonomy_7_length_4: to_m
+taxonomy_7_length_5: to_m6
+taxonomy_7_upper: TO_M6
+taxonomy_7_upper_length_1: T
+taxonomy_7_upper_length_2: TO
+taxonomy_7_upper_length_3: TO_
+taxonomy_7_upper_length_4: TO_M
+taxonomy_7_upper_length_5: TO_M6
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''

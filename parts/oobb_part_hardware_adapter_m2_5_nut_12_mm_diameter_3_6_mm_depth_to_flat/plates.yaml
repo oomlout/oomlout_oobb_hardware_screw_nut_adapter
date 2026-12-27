@@ -1,0 +1,56 @@
+project: M2.5 nut / flat
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 66b0effda683b6965c2df0907fd26cde621c18b8ed2dc02134880f33a5e48ae3
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_hardware_adapter_m2_5_nut_12_mm_diameter_3_6_mm_depth_to_flat
+    name: M2.5 nut / flat
+    source_stls:
+    - parts/oobb_part_hardware_adapter_m2_5_nut_12_mm_diameter_3_6_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - f624e3b58020771daead3863c8130bffc39b7db47ec820beb16dd4063bd29455
+    objects:
+    - name: M2.5 nut / flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print with the hex pocket on the bed. Two bridge layers close the seat
+      around the bore.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 66b0effda683b6965c2df0907fd26cde621c18b8ed2dc02134880f33a5e48ae3
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 115857
+    warnings: ''
+    pause_after_mm: []

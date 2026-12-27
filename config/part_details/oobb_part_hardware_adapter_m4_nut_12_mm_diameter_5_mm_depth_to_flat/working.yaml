@@ -1,0 +1,37 @@
+kind: adapter
+code: m4_nut
+title: M4 nut / flat
+fastener: M4 nut
+legacy: m4_nut
+archive: oobb_part_oomlout_oobb_hardware_screw_nut_adapter_adapter_1_width_1_height_12_diameter_3_5_mm_depth_m4_nut_12_mm_diameter_to_flat_extra
+mount: to_flat
+diameter: 12
+depth: 5
+body_depth: 5
+bore_radius: 2.25
+seat_radius: 4.2698
+seat_depth: 3.4
+fastener_type: nut
+sleeve_diameter: 5.75
+sleeve_depth: 0
+overhang: true
+bridge_layer: 0.2
+matching_cap: oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+note: Print with the hex pocket on the bed. Two bridge layers close the seat around the bore.
+taxonomy:
+- oobb
+- part
+- hardware_adapter
+- m4_nut
+- 12_mm_diameter
+- 5_mm_depth
+- to_flat
+printed_pieces:
+- index: 1
+  role: adapter
+  quantity: 1
+  slot: 1
+  plate: 1
+  name: M4 nut / flat
+  source: 3dpr
+  step: 1

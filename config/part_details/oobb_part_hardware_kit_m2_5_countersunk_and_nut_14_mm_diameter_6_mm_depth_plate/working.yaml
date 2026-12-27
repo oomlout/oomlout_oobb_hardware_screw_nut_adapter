@@ -1,0 +1,99 @@
+kind: kit
+code: m2_5_countersunk_and_nut
+title: M2.5 two-sided joint
+diameter: 14
+depth: 6
+mount: plate
+note: Print both adapters and two caps. Supply the screw, nut and plate separately.
+printed_pieces:
+- index: 1
+  role: seat
+  quantity: 1
+  slot: 1
+  plate: 1
+  name: Screw seat
+  source: part_1/3dpr
+  design: oobb_part_hardware_adapter_m2_5_countersunk_12_mm_diameter_6_mm_depth_to_m6
+  step: 1
+- index: 2
+  role: holder
+  quantity: 1
+  slot: 1
+  plate: 1
+  name: Nut seat
+  source: part_2/3dpr
+  design: oobb_part_hardware_adapter_m2_5_nut_12_mm_diameter_3_6_mm_depth_to_flat
+  step: 2
+- index: 3
+  role: upper
+  quantity: 1
+  slot: 1
+  plate: 1
+  name: Head cap
+  source: part_3/3dpr
+  design: oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+  step: 4
+- index: 4
+  role: lower
+  quantity: 1
+  slot: 1
+  plate: 1
+  name: Nut cap
+  source: part_4/3dpr
+  design: oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+  step: 4
+steps:
+- title: Locate the screw seat
+  add:
+  - plate
+  - seat
+  action: Insert the sleeve in the middle hole of the 6 mm plate. Keep the countersink facing out.
+- title: Fit the nut underneath
+  add:
+  - holder
+  - nut
+  action: Centre the flat adapter below the hole. Push the M2.5 nut into the hex pocket from below and hold
+    it there.
+- title: Join the two sides
+  add:
+  - screw
+  action: Thread the 12 mm screw from above. Check the adapter sits flat and neither end projects beyond
+    its rim.
+- title: Fit both caps
+  add:
+  - upper
+  - lower
+  action: Try each cap by hand, open side towards the flange. Stop if a cap binds or touches the hardware.
+hardware:
+  plate:
+    name: 3 x 3 plate, 6 mm
+    quantity: 1
+    id: oobb_part_plate_basic_3_width_3_height_6_depth
+    identity_source: https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_3_width_3_height_6_depth
+    file: source_file/example/plate.stl
+    original: 3dpr_solidcraft.stl
+    sha256: 90383b67dd4fd0c70928259e378cd3d14035ab0204bee6aeb63f1110689902a5
+  screw:
+    name: M2.5 x 12 mm screw
+    quantity: 1
+    id: hardware_screw_countersunk_pozidriv_bright_zinc_plated_m2_5_diameter_12_mm_length
+    identity_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m2_5_diameter_12_mm_length
+    file: source_file/example/screw.glb
+    original: three_d_model/model_display.glb
+    sha256: b205ec6d8f64e2a0c92ce3e34617bfeb2331de39255f131acf9bfaf4887165cd
+  nut:
+    name: M2.5 hex nut
+    quantity: 1
+    id: hardware_nut_m2_5
+    identity_source: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m2_5
+    file: source_file/example/nut.glb
+    original: three_d_model/model_display.glb
+    sha256: b72e5d13a60878986a8f765071e5b891ce78d8a8de54084675e7dff07a596eeb
+taxonomy:
+- oobb
+- part
+- hardware_kit
+- m2_5_countersunk_and_nut
+- 14_mm_diameter
+- 6_mm_depth
+- plate

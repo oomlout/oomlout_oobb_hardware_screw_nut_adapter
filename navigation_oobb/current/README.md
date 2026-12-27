@@ -1,0 +1,16 @@
+# Active screw and nut adapters
+
+- [M2.5 countersunk / flat](adapter/oobb_part_hardware_adapter_m2_5_countersunk_12_mm_diameter_3_mm_depth_to_flat/README.md)
+- [M2.5 countersunk / M6 sleeve](adapter/oobb_part_hardware_adapter_m2_5_countersunk_12_mm_diameter_6_mm_depth_to_m6/README.md)
+- [M2.5 nut / flat](adapter/oobb_part_hardware_adapter_m2_5_nut_12_mm_diameter_3_6_mm_depth_to_flat/README.md)
+- [M2.5 nut / M6 sleeve](adapter/oobb_part_hardware_adapter_m2_5_nut_12_mm_diameter_5_1_mm_depth_to_m6/README.md)
+- [M2 countersunk / flat](adapter/oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_3_mm_depth_to_flat/README.md)
+- [M2 countersunk / M6 sleeve](adapter/oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_6_mm_depth_to_m6/README.md)
+- [3 mm wood screw / flat](adapter/oobb_part_hardware_adapter_m3_screw_wood_12_mm_diameter_3_mm_depth_to_flat/README.md)
+- [3 mm wood screw / M6 sleeve](adapter/oobb_part_hardware_adapter_m3_screw_wood_12_mm_diameter_6_mm_depth_to_m6/README.md)
+- [M4 nut / flat](adapter/oobb_part_hardware_adapter_m4_nut_12_mm_diameter_5_mm_depth_to_flat/README.md)
+- [M4 nut / M6 sleeve](adapter/oobb_part_hardware_adapter_m4_nut_12_mm_diameter_6_5_mm_depth_to_m6/README.md)
+- [4 mm wood screw / flat](adapter/oobb_part_hardware_adapter_m4_screw_wood_12_mm_diameter_3_9_mm_depth_to_flat/README.md)
+- [M5 nut / flat](adapter/oobb_part_hardware_adapter_m5_nut_12_mm_diameter_6_mm_depth_to_flat/README.md)
+- [12 mm over-cap](cap/oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth/README.md)
+- [M2.5 two-sided joint](kit/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/README.md)

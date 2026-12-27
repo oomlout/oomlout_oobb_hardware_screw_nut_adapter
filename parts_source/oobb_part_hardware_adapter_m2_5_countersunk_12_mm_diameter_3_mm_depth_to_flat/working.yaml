@@ -1,0 +1,58 @@
+name: adapter
+oobb_details:
+  archive: oobb_part_oomlout_oobb_hardware_screw_nut_adapter_adapter_1_width_1_height_12_diameter_3_mm_depth_m2d5_12_mm_diameter_to_flat_extra
+  body_depth: 3
+  bore_radius: 1.55
+  bridge_layer: 0.2
+  code: m2_5_countersunk
+  depth: 3
+  diameter: 12
+  fastener: M2.5 countersunk
+  fastener_type: countersunk
+  kind: adapter
+  legacy: m2d5
+  matching_cap: oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+  mount: to_flat
+  note: Print with the countersink facing up. The cone is 1.4 mm deep to clear the
+    example Pozidriv head.
+  oobb_type: adapter
+  overhang: true
+  printed_pieces:
+  - index: 1
+    name: M2.5 countersunk / flat
+    plate: 1
+    quantity: 1
+    role: adapter
+    slot: 1
+    source: 3dpr
+    step: 1
+  run_scad: true
+  run_solidcraft: false
+  seat_depth: 1.4
+  seat_radius: 3.45
+  sleeve_depth: 0
+  sleeve_diameter: 5.75
+  taxonomy:
+  - oobb
+  - part
+  - hardware_adapter
+  - m2_5_countersunk
+  - 12_mm_diameter
+  - 3_mm_depth
+  - to_flat
+  title: M2.5 countersunk / flat
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: hardware_adapter
+taxonomy_4: m2_5_countersunk
+taxonomy_5: 12_mm_diameter
+taxonomy_6: 3_mm_depth
+taxonomy_7: to_flat
+taxonomy_8: ''
+taxonomy_9: ''

@@ -1,0 +1,221 @@
+bip_39_2_word_array:
+- actress
+- swap
+bip_39_2_word_no_space: actressswap
+bip_39_2_word_space: actress swap
+bip_39_2_word_underscore: actress_swap
+bip_39_3_word_array:
+- actress
+- swap
+- judge
+bip_39_3_word_no_space: actressswapjudge
+bip_39_3_word_space: actress swap judge
+bip_39_3_word_underscore: actress_swap_judge
+bip_39_4_word_array:
+- actress
+- swap
+- judge
+- umbrella
+bip_39_4_word_no_space: actressswapjudgeumbrella
+bip_39_4_word_space: actress swap judge umbrella
+bip_39_4_word_underscore: actress_swap_judge_umbrella
+bip_39_full_array:
+- actress
+- swap
+- judge
+- umbrella
+- poverty
+- nice
+- enough
+- faith
+- space
+- tourist
+- run
+- ask
+bip_39_full_no_space: actressswapjudgeumbrellapovertyniceenoughfaithspacetouristrunask
+bip_39_full_space: actress swap judge umbrella poverty nice enough faith space tourist
+    run ask
+bip_39_full_underscore: actress_swap_judge_umbrella_poverty_nice_enough_faith_space_tourist_run_ask
+directory: parts/oobb_part_hardware_adapter_m4_nut_12_mm_diameter_6_5_mm_depth_to_m6
+id: oobb_part_hardware_adapter_m4_nut_12_mm_diameter_6_5_mm_depth_to_m6
+id_no_class: oobb_part_hardware_adapter_m4_nut_12_mm_diameter_6_5_mm_depth_to_m6
+id_no_size: oobb_part_hardware_adapter_m4_nut_12_mm_diameter_6_5_mm_depth_to_m6
+id_no_type: oobb_part_hardware_adapter_m4_nut_12_mm_diameter_6_5_mm_depth_to_m6
+link_github: https://github.com/oomlout/oomlout_oobb_hardware_screw_nut_adapter/tree/main/parts/oobb_part_hardware_adapter_m4_nut_12_mm_diameter_6_5_mm_depth_to_m6
+link_main: https://github.com/oomlout/oomlout_oobb_hardware_screw_nut_adapter/tree/main/parts/oobb_part_hardware_adapter_m4_nut_12_mm_diameter_6_5_mm_depth_to_m6
+link_redirect: https://github.com/oomlout/oomlout_oobb_hardware_screw_nut_adapter/tree/main/parts/oobb_part_hardware_adapter_m4_nut_12_mm_diameter_6_5_mm_depth_to_m6
+md5: 02db69e2f61a912ad2ba90d05cbef506
+md5_10: 02db69e2f6
+md5_10_upper: 02DB69E2F6
+md5_5: 02db6
+md5_5_upper: 02DB6
+md5_6: 02db69
+md5_6_alpha: 40h5mp
+md5_6_alpha_legacy: 40h5
+md5_6_alpha_upper: 40H5MP
+md5_6_upper: 02DB69
+name: Oobb Part Hardware Adapter M4 Nut 12 Mm Diameter 6 5 Mm Depth To M6
+name_no_class: Oobb Part Hardware Adapter M4 Nut 12 Mm Diameter 6 5 Mm Depth To M6
+name_no_size: Oobb Part Hardware Adapter M4 Nut 12 Mm Diameter 6 5 Mm Depth To M6
+name_no_type: Oobb Part Hardware Adapter M4 Nut 12 Mm Diameter 6 5 Mm Depth To M6
+name_proper: M4 nut / M6 sleeve
+name_space: oobb part hardware adapter m4 nut 12 mm diameter 6 5 mm depth to m6
+name_upper: OOBB PART HARDWARE ADAPTER M4 NUT 12 MM DIAMETER 6 5 MM DEPTH TO M6
+oobb_details:
+    archive: oobb_part_oomlout_oobb_hardware_screw_nut_adapter_adapter_1_width_1_height_12_diameter_3_5_mm_depth_m4_nut_12_mm_diameter_to_m6_bolt_extra
+    body_depth: 5
+    bore_radius: 2.25
+    bridge_layer: 0.2
+    code: m4_nut
+    depth: 6.5
+    diameter: 12
+    fastener: M4 nut
+    fastener_type: nut
+    kind: adapter
+    legacy: m4_nut
+    matching_cap: oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+    mount: to_m6
+    note: Print with the hex pocket on the bed. Two bridge layers close the seat around
+        the bore.
+    oobb_type: adapter
+    overhang: true
+    printed_pieces:
+    -   index: 1
+        name: M4 nut / M6 sleeve
+        plate: 1
+        quantity: 1
+        role: adapter
+        slot: 1
+        source: 3dpr
+        step: 1
+    run_scad: true
+    run_solidcraft: false
+    seat_depth: 3.4
+    seat_radius: 4.2698
+    sleeve_depth: 1.5
+    sleeve_diameter: 5.75
+    taxonomy:
+    - oobb
+    - part
+    - hardware_adapter
+    - m4_nut
+    - 12_mm_diameter
+    - 6_5_mm_depth
+    - to_m6
+    title: M4 nut / M6 sleeve
+oomp_key: oomp_oobb_part_hardware_adapter_m4_nut_12_mm_diameter_6_5_mm_depth_to_m6
+project_name: oomlout_oobb_hardware_screw_nut_adapter
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: hardware_adapter
+taxonomy_3_capital: Hardware Adapter
+taxonomy_3_first_letter: h
+taxonomy_3_first_letter_upper: H
+taxonomy_3_length_1: h
+taxonomy_3_length_2: ha
+taxonomy_3_length_3: har
+taxonomy_3_length_4: hard
+taxonomy_3_length_5: hardw
+taxonomy_3_upper: HARDWARE_ADAPTER
+taxonomy_3_upper_length_1: H
+taxonomy_3_upper_length_2: HA
+taxonomy_3_upper_length_3: HAR
+taxonomy_3_upper_length_4: HARD
+taxonomy_3_upper_length_5: HARDW
+taxonomy_4: m4_nut
+taxonomy_4_capital: M4 Nut
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: m4
+taxonomy_4_length_3: m4_
+taxonomy_4_length_4: m4_n
+taxonomy_4_length_5: m4_nu
+taxonomy_4_upper: M4_NUT
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: M4
+taxonomy_4_upper_length_3: M4_
+taxonomy_4_upper_length_4: M4_N
+taxonomy_4_upper_length_5: M4_NU
+taxonomy_5: 12_mm_diameter
+taxonomy_5_capital: 12 mm Diameter
+taxonomy_5_first_letter: '1'
+taxonomy_5_first_letter_upper: '1'
+taxonomy_5_length_1: '1'
+taxonomy_5_length_2: '12'
+taxonomy_5_length_3: '12_'
+taxonomy_5_length_4: 12_m
+taxonomy_5_length_5: 12_mm
+taxonomy_5_upper: 12_MM_DIAMETER
+taxonomy_5_upper_length_1: '1'
+taxonomy_5_upper_length_2: '12'
+taxonomy_5_upper_length_3: '12_'
+taxonomy_5_upper_length_4: 12_M
+taxonomy_5_upper_length_5: 12_MM
+taxonomy_6: 6_5_mm_depth
+taxonomy_6_capital: 6.5 mm Depth
+taxonomy_6_first_letter: '6'
+taxonomy_6_first_letter_upper: '6'
+taxonomy_6_length_1: '6'
+taxonomy_6_length_2: '6_'
+taxonomy_6_length_3: '6_5'
+taxonomy_6_length_4: '6_5_'
+taxonomy_6_length_5: 6_5_m
+taxonomy_6_upper: 6_5_MM_DEPTH
+taxonomy_6_upper_length_1: '6'
+taxonomy_6_upper_length_2: '6_'
+taxonomy_6_upper_length_3: '6_5'
+taxonomy_6_upper_length_4: '6_5_'
+taxonomy_6_upper_length_5: 6_5_M
+taxonomy_7: to_m6
+taxonomy_7_capital: To M6
+taxonomy_7_first_letter: t
+taxonomy_7_first_letter_upper: T
+taxonomy_7_length_1: t
+taxonomy_7_length_2: to
+taxonomy_7_length_3: to_
+taxonomy_7_length_4: to_m
+taxonomy_7_length_5: to_m6
+taxonomy_7_upper: TO_M6
+taxonomy_7_upper_length_1: T
+taxonomy_7_upper_length_2: TO
+taxonomy_7_upper_length_3: TO_
+taxonomy_7_upper_length_4: TO_M
+taxonomy_7_upper_length_5: TO_M6
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''

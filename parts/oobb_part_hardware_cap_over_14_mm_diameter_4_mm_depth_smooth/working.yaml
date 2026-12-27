@@ -1,0 +1,212 @@
+bip_39_2_word_array:
+- benefit
+- long
+bip_39_2_word_no_space: benefitlong
+bip_39_2_word_space: benefit long
+bip_39_2_word_underscore: benefit_long
+bip_39_3_word_array:
+- benefit
+- long
+- grain
+bip_39_3_word_no_space: benefitlonggrain
+bip_39_3_word_space: benefit long grain
+bip_39_3_word_underscore: benefit_long_grain
+bip_39_4_word_array:
+- benefit
+- long
+- grain
+- buzz
+bip_39_4_word_no_space: benefitlonggrainbuzz
+bip_39_4_word_space: benefit long grain buzz
+bip_39_4_word_underscore: benefit_long_grain_buzz
+bip_39_full_array:
+- benefit
+- long
+- grain
+- buzz
+- struggle
+- ability
+- magnet
+- total
+- analyst
+- animal
+- unique
+- unique
+bip_39_full_no_space: benefitlonggrainbuzzstruggleabilitymagnettotalanalystanimaluniqueunique
+bip_39_full_space: benefit long grain buzz struggle ability magnet total analyst animal
+    unique unique
+bip_39_full_underscore: benefit_long_grain_buzz_struggle_ability_magnet_total_analyst_animal_unique_unique
+directory: parts/oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+id: oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+id_no_class: oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+id_no_size: oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+id_no_type: oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+link_github: https://github.com/oomlout/oomlout_oobb_hardware_screw_nut_adapter/tree/main/parts/oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+link_main: https://github.com/oomlout/oomlout_oobb_hardware_screw_nut_adapter/tree/main/parts/oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+link_redirect: https://github.com/oomlout/oomlout_oobb_hardware_screw_nut_adapter/tree/main/parts/oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+md5: 153079960fcd7400617f2e084123b676
+md5_10: 153079960f
+md5_10_upper: 153079960F
+md5_5: '15307'
+md5_5_upper: '15307'
+md5_6: '153079'
+md5_6_alpha: tri1oe
+md5_6_alpha_legacy: tri1
+md5_6_alpha_upper: TRI1OE
+md5_6_upper: '153079'
+name: Oobb Part Hardware Cap Over 14 Mm Diameter 4 Mm Depth Smooth
+name_no_class: Oobb Part Hardware Cap Over 14 Mm Diameter 4 Mm Depth Smooth
+name_no_size: Oobb Part Hardware Cap Over 14 Mm Diameter 4 Mm Depth Smooth
+name_no_type: Oobb Part Hardware Cap Over 14 Mm Diameter 4 Mm Depth Smooth
+name_proper: 12 mm over-cap
+name_space: oobb part hardware cap over 14 mm diameter 4 mm depth smooth
+name_upper: OOBB PART HARDWARE CAP OVER 14 MM DIAMETER 4 MM DEPTH SMOOTH
+oobb_details:
+    archive: oobb_part_oomlout_oobb_hardware_screw_nut_adapter_cap_1_width_1_height_12_diameter_3_mm_depth_over_size_12_diameter_extra
+    code: over
+    depth: 4
+    diameter: 14
+    fit_taper: 0.075
+    kind: cap
+    mount: smooth
+    note: Print roof down. The opening narrows from 12.15 to 11.85 mm. Test the friction
+        fit before fitting a fastener.
+    oobb_type: cap
+    printed_pieces:
+    -   index: 1
+        name: 12 mm over-cap
+        plate: 1
+        quantity: 1
+        role: cap
+        slot: 1
+        source: 3dpr
+        step: 1
+    roof_thickness: 1
+    run_scad: true
+    run_solidcraft: false
+    taxonomy:
+    - oobb
+    - part
+    - hardware_cap
+    - over
+    - 14_mm_diameter
+    - 4_mm_depth
+    - smooth
+    title: 12 mm over-cap
+    wall_thickness: 1
+oomp_key: oomp_oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+project_name: oomlout_oobb_hardware_screw_nut_adapter
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: hardware_cap
+taxonomy_3_capital: Hardware Cap
+taxonomy_3_first_letter: h
+taxonomy_3_first_letter_upper: H
+taxonomy_3_length_1: h
+taxonomy_3_length_2: ha
+taxonomy_3_length_3: har
+taxonomy_3_length_4: hard
+taxonomy_3_length_5: hardw
+taxonomy_3_upper: HARDWARE_CAP
+taxonomy_3_upper_length_1: H
+taxonomy_3_upper_length_2: HA
+taxonomy_3_upper_length_3: HAR
+taxonomy_3_upper_length_4: HARD
+taxonomy_3_upper_length_5: HARDW
+taxonomy_4: over
+taxonomy_4_capital: Over
+taxonomy_4_first_letter: o
+taxonomy_4_first_letter_upper: O
+taxonomy_4_length_1: o
+taxonomy_4_length_2: ov
+taxonomy_4_length_3: ove
+taxonomy_4_length_4: over
+taxonomy_4_length_5: over
+taxonomy_4_upper: OVER
+taxonomy_4_upper_length_1: O
+taxonomy_4_upper_length_2: OV
+taxonomy_4_upper_length_3: OVE
+taxonomy_4_upper_length_4: OVER
+taxonomy_4_upper_length_5: OVER
+taxonomy_5: 14_mm_diameter
+taxonomy_5_capital: 14 mm Diameter
+taxonomy_5_first_letter: '1'
+taxonomy_5_first_letter_upper: '1'
+taxonomy_5_length_1: '1'
+taxonomy_5_length_2: '14'
+taxonomy_5_length_3: '14_'
+taxonomy_5_length_4: 14_m
+taxonomy_5_length_5: 14_mm
+taxonomy_5_upper: 14_MM_DIAMETER
+taxonomy_5_upper_length_1: '1'
+taxonomy_5_upper_length_2: '14'
+taxonomy_5_upper_length_3: '14_'
+taxonomy_5_upper_length_4: 14_M
+taxonomy_5_upper_length_5: 14_MM
+taxonomy_6: 4_mm_depth
+taxonomy_6_capital: 4 mm Depth
+taxonomy_6_first_letter: '4'
+taxonomy_6_first_letter_upper: '4'
+taxonomy_6_length_1: '4'
+taxonomy_6_length_2: '4_'
+taxonomy_6_length_3: 4_m
+taxonomy_6_length_4: 4_mm
+taxonomy_6_length_5: 4_mm_
+taxonomy_6_upper: 4_MM_DEPTH
+taxonomy_6_upper_length_1: '4'
+taxonomy_6_upper_length_2: '4_'
+taxonomy_6_upper_length_3: 4_M
+taxonomy_6_upper_length_4: 4_MM
+taxonomy_6_upper_length_5: 4_MM_
+taxonomy_7: smooth
+taxonomy_7_capital: Smooth
+taxonomy_7_first_letter: s
+taxonomy_7_first_letter_upper: S
+taxonomy_7_length_1: s
+taxonomy_7_length_2: sm
+taxonomy_7_length_3: smo
+taxonomy_7_length_4: smoo
+taxonomy_7_length_5: smoot
+taxonomy_7_upper: SMOOTH
+taxonomy_7_upper_length_1: S
+taxonomy_7_upper_length_2: SM
+taxonomy_7_upper_length_3: SMO
+taxonomy_7_upper_length_4: SMOO
+taxonomy_7_upper_length_5: SMOOT
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''

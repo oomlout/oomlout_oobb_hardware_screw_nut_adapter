@@ -1,0 +1,58 @@
+name: adapter
+oobb_details:
+  archive: oobb_part_oomlout_oobb_hardware_screw_nut_adapter_adapter_1_width_1_height_12_diameter_3_5_mm_depth_m4_nut_12_mm_diameter_to_m6_bolt_extra
+  body_depth: 5
+  bore_radius: 2.25
+  bridge_layer: 0.2
+  code: m4_nut
+  depth: 6.5
+  diameter: 12
+  fastener: M4 nut
+  fastener_type: nut
+  kind: adapter
+  legacy: m4_nut
+  matching_cap: oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+  mount: to_m6
+  note: Print with the hex pocket on the bed. Two bridge layers close the seat around
+    the bore.
+  oobb_type: adapter
+  overhang: true
+  printed_pieces:
+  - index: 1
+    name: M4 nut / M6 sleeve
+    plate: 1
+    quantity: 1
+    role: adapter
+    slot: 1
+    source: 3dpr
+    step: 1
+  run_scad: true
+  run_solidcraft: false
+  seat_depth: 3.4
+  seat_radius: 4.2698
+  sleeve_depth: 1.5
+  sleeve_diameter: 5.75
+  taxonomy:
+  - oobb
+  - part
+  - hardware_adapter
+  - m4_nut
+  - 12_mm_diameter
+  - 6_5_mm_depth
+  - to_m6
+  title: M4 nut / M6 sleeve
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: hardware_adapter
+taxonomy_4: m4_nut
+taxonomy_5: 12_mm_diameter
+taxonomy_6: 6_5_mm_depth
+taxonomy_7: to_m6
+taxonomy_8: ''
+taxonomy_9: ''

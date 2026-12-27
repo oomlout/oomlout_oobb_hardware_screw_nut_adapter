@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adapter archive · OOBB</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#132d2d;background:#f6f6f1}
+body{margin:auto;padding:clamp(14px,4vw,60px);max-width:1160px}header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-top:6px solid #008489;padding-top:12px}header b{letter-spacing:.16em;font-size:13px}
+a{color:#006668;font-weight:600;text-underline-offset:3px}h1{font-size:clamp(26px,4vw,46px);letter-spacing:-.04em;margin:24px 0 0}
+p{max-width:88ch;margin:8px 0 24px}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+label{font-size:14px;font-weight:650}select,button{font:inherit;border:1px solid #8dacab;border-radius:6px;background:white;padding:9px;color:inherit}
+button{cursor:pointer;font-size:14px;font-weight:600}button:disabled{opacity:.45;cursor:default}select{display:block;width:100%;margin-top:5px}
+footer{padding:16px 0}section{background:white;overflow:auto;border:1px solid #c1d1d1;border-radius:10px;max-height:60vh}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px;text-align:left;font-variant-numeric:tabular-nums}
+td,th{padding:10px 12px;border-bottom:1px solid #dfe8e8}th{position:sticky;top:0;background:#183c3d;color:white}
+tr:hover{background:#e2f6f4}strong{color:#a34216}small{display:block;margin-top:16px}
+</style>
+<header><b>OOBB &nbsp; / &nbsp; HARDWARE</b><a href="__ROOT__">Current print projects ↗</a></header>
+<h1>Screw and nut adapter archive</h1>
+<p>Filter historical drawings by their original dimensions in millimetres. For caps, diameter means the mating size. Depth is the archive label and can exclude sleeves, backing or the cap roof. Check the SCAD before printing.</p>
+<form id="filters"></form>
+<footer><output aria-live="polite"></output><div><button id="clear">Reset</button> <button id="back">Previous</button> <button id="next">Next</button></div></footer>
+<section aria-label="Historical designs"><table><thead><tr><th>Fastener</th><th>Ø mm</th><th>Depth</th><th>Mount</th><th>Style</th><th>Marking</th><th>GitHub files</th></tr></thead><tbody></tbody></table></section>
+<small>Eight shallow M6 nut seats have no solid left after the pocket cut. Their rows link only to source. The other archived STLs have not been fit-tested. File links need internet access.</small>
+<script id="records" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const rows=JSON.parse(document.querySelector("#records").textContent);
+const fields={family:"Fastener",diameter:"Diameter",depth:"Depth",mount:"Mount",style:"Style",marking:"Marking",status:"STL status"};
+const form=document.querySelector("form"), body=document.querySelector("tbody"), size=40;
+let page=0;
+for(const [key,label] of Object.entries(fields)){
+ const field=document.createElement("label"),select=document.createElement("select");
+ field.textContent=label;select.name=key;select.add(new Option("All",""));
+ const choices=[...new Set(rows.map(x=>x[key]).filter(Boolean))];
+ choices.sort((a,b)=>key==="diameter"||key==="depth"?Number(a)-Number(b):a.localeCompare(b,"en",{numeric:true}));
+ for(const val of choices)select.add(new Option(val,val));
+ field.append(select);form.append(field);
+}
+function show(n){
+ page=n;
+ const filters=[...new FormData(form)].filter(([k,v])=>v);
+ const matches=rows.filter(x=>filters.every(([k,v])=>x[k]===v)),start=n*size;
+ body.replaceChildren();
+ for(const x of matches.slice(start,start+size)){
+  const tr=body.insertRow();
+  for(const key of ["family","diameter","depth","mount","style","marking"])tr.insertCell().textContent=x[key]||"—";
+  const td=tr.insertCell();
+  for(const ext of ["scad","stl"]){
+   const link=document.createElement(ext==="stl"&&x.status==="No solid"?"strong":"a");
+   if(link.tagName==="A"){
+    link.href="__ROOT__/blob/main/scad_output/"+x.folder+"/3dpr."+ext;link.textContent=ext.toUpperCase();
+   }else link.textContent="No solid";
+   td.append(link," ");
+  }
+ }
+ document.querySelector("output").textContent=matches.length?(start+1)+"–"+Math.min(start+size,matches.length)+" of "+matches.length+" designs":"No matches. Reset or change a filter.";
+ document.querySelector("#back").disabled=!n;document.querySelector("#next").disabled=start+size>=matches.length;
+ document.querySelector("section").scrollTop=0;
+}
+form.onchange=()=>show(0);document.querySelector("#clear").onclick=()=>{form.reset();show(0)};
+document.querySelector("#next").onclick=()=>show(page+1);document.querySelector("#back").onclick=()=>show(page-1);
+show(0);
+</script></html>

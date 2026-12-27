@@ -1,0 +1,371 @@
+project: OOBB screw and nut adapters
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 14
+files:
+- file: working.3mf
+  sha256: 0322a74c607f976b77f5e686ba7f3abd15e9d61b3ad9c3389be13a47b0eed800
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_hardware_adapter_m2_5_countersunk_12_mm_diameter_3_mm_depth_to_flat
+    name: M2.5 countersunk / flat
+    source_stls:
+    - parts/oobb_part_hardware_adapter_m2_5_countersunk_12_mm_diameter_3_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - 6aceb377f67fff987129adfdf06885bc0c7076131a4aa8cf451062f6d207fa9a
+    objects:
+    - name: M2.5 countersunk / flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print with the countersink facing up. The cone is 1.4 mm deep to clear
+      the example Pozidriv head.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_hardware_adapter_m2_5_countersunk_12_mm_diameter_6_mm_depth_to_m6
+    name: M2.5 countersunk / M6 sleeve
+    source_stls:
+    - parts/oobb_part_hardware_adapter_m2_5_countersunk_12_mm_diameter_6_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - cd083b1db0600641a5d44b41af7c4f2f8dae70a451325331136ebb58572a1925
+    objects:
+    - name: M2.5 countersunk / M6 sleeve
+      filament: 1
+    printed_pieces: 1
+    notes: Print with the sleeve pointing up. The cone is 1.4 mm deep to clear the
+      example Pozidriv head.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_hardware_adapter_m2_5_nut_12_mm_diameter_3_6_mm_depth_to_flat
+    name: M2.5 nut / flat
+    source_stls:
+    - parts/oobb_part_hardware_adapter_m2_5_nut_12_mm_diameter_3_6_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - f624e3b58020771daead3863c8130bffc39b7db47ec820beb16dd4063bd29455
+    objects:
+    - name: M2.5 nut / flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print with the hex pocket on the bed. Two bridge layers close the seat
+      around the bore.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_hardware_adapter_m2_5_nut_12_mm_diameter_5_1_mm_depth_to_m6
+    name: M2.5 nut / M6 sleeve
+    source_stls:
+    - parts/oobb_part_hardware_adapter_m2_5_nut_12_mm_diameter_5_1_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - dc53a60c7960e9655f2ca41041aa7de435164932ff23007a473221772175dab9
+    objects:
+    - name: M2.5 nut / M6 sleeve
+      filament: 1
+    printed_pieces: 1
+    notes: Print with the hex pocket on the bed. Two bridge layers close the seat
+      around the bore.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_3_mm_depth_to_flat
+    name: M2 countersunk / flat
+    source_stls:
+    - parts/oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_3_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - 4e36b719fd2f1f5c90b8337ff5396d4357cc7f2224b8545b01b49c61a018f5a1
+    objects:
+    - name: M2 countersunk / flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print with the countersink facing up.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_6_mm_depth_to_m6
+    name: M2 countersunk / M6 sleeve
+    source_stls:
+    - parts/oobb_part_hardware_adapter_m2_countersunk_12_mm_diameter_6_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - 6718ac22d4336d302b00cf2aad23d71e5ab7a66c4b1116a8bb41297af165684b
+    objects:
+    - name: M2 countersunk / M6 sleeve
+      filament: 1
+    printed_pieces: 1
+    notes: Print with the sleeve pointing up.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_hardware_adapter_m3_screw_wood_12_mm_diameter_3_mm_depth_to_flat
+    name: 3 mm wood screw / flat
+    source_stls:
+    - parts/oobb_part_hardware_adapter_m3_screw_wood_12_mm_diameter_3_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - 60ea9207a49cb05496524f9007695ed80e9585aa261cfa9e662d7fd9eabaa987
+    objects:
+    - name: 3 mm wood screw / flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print with the countersink facing up.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_hardware_adapter_m3_screw_wood_12_mm_diameter_6_mm_depth_to_m6
+    name: 3 mm wood screw / M6 sleeve
+    source_stls:
+    - parts/oobb_part_hardware_adapter_m3_screw_wood_12_mm_diameter_6_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - 419233c44334abc2d433fb88ca481b8bee203ee0a2d81ab5cb39d9a6ac852e69
+    objects:
+    - name: 3 mm wood screw / M6 sleeve
+      filament: 1
+    printed_pieces: 1
+    notes: Print with the sleeve pointing up.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_hardware_adapter_m4_nut_12_mm_diameter_5_mm_depth_to_flat
+    name: M4 nut / flat
+    source_stls:
+    - parts/oobb_part_hardware_adapter_m4_nut_12_mm_diameter_5_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - 87f595b2aff7d0300af9ccaafa4eba7d7a924fd282294a2e4ee3c20e03ab5c7b
+    objects:
+    - name: M4 nut / flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print with the hex pocket on the bed. Two bridge layers close the seat
+      around the bore.
+- file: working_2.3mf
+  sha256: a696a1bf5051614d1561d438a738bf81e0f5858c7d3e9426655263f6dc5f5e62
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_hardware_adapter_m4_nut_12_mm_diameter_6_5_mm_depth_to_m6
+    name: M4 nut / M6 sleeve
+    source_stls:
+    - parts/oobb_part_hardware_adapter_m4_nut_12_mm_diameter_6_5_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - 14d453116712c1cbeb2238ebd414efcdc9c53c1b20dbd703626b293e53beef06
+    objects:
+    - name: M4 nut / M6 sleeve
+      filament: 1
+    printed_pieces: 1
+    notes: Print with the hex pocket on the bed. Two bridge layers close the seat
+      around the bore.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_hardware_adapter_m4_screw_wood_12_mm_diameter_3_9_mm_depth_to_flat
+    name: 4 mm wood screw / flat
+    source_stls:
+    - parts/oobb_part_hardware_adapter_m4_screw_wood_12_mm_diameter_3_9_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - 0f4efe98235c95e8dd388fd5e09b36db31b5a8e73d93506044139be9d6acc7cf
+    objects:
+    - name: 4 mm wood screw / flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print with the countersink facing up. Centre by hand over an M6 clearance
+      hole. The bore leaves too little wall for a 5.75 mm sleeve.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_hardware_adapter_m5_nut_12_mm_diameter_6_mm_depth_to_flat
+    name: M5 nut / flat
+    source_stls:
+    - parts/oobb_part_hardware_adapter_m5_nut_12_mm_diameter_6_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - 1fa97f2c0c4128f38d5673c1f3ffe0eacd9fc2208ae3a62d5aac66c238a503dc
+    objects:
+    - name: M5 nut / flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print with the hex pocket on the bed. Two bridge layers close the seat
+      around the bore. Centre by hand over an M6 clearance hole. The bore leaves too
+      little wall for a 5.75 mm sleeve.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth
+    name: 12 mm over-cap
+    source_stls:
+    - parts/oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth/3dpr.stl
+    source_sha256:
+    - e132cf145a8fdf144c8e75ed5714cfd53b5187cbe7e1c73925edbb69d2c0ab19
+    objects:
+    - name: 12 mm over-cap
+      filament: 1
+    printed_pieces: 1
+    notes: Print roof down. The opening narrows from 12.15 to 11.85 mm. Test the friction
+      fit before fitting a fastener.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate
+    name: M2.5 two-sided joint
+    source_stls:
+    - parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/part_1/3dpr.stl
+    - parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/part_2/3dpr.stl
+    - parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/part_3/3dpr.stl
+    - parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/part_4/3dpr.stl
+    source_sha256:
+    - cd083b1db0600641a5d44b41af7c4f2f8dae70a451325331136ebb58572a1925
+    - f624e3b58020771daead3863c8130bffc39b7db47ec820beb16dd4063bd29455
+    - e132cf145a8fdf144c8e75ed5714cfd53b5187cbe7e1c73925edbb69d2c0ab19
+    - e132cf145a8fdf144c8e75ed5714cfd53b5187cbe7e1c73925edbb69d2c0ab19
+    objects:
+    - name: Screw seat
+      filament: 1
+    - name: Nut seat
+      filament: 1
+    - name: Head cap
+      filament: 1
+    - name: Nut cap
+      filament: 1
+    printed_pieces: 4
+    notes: Print both adapters and two caps. Supply the screw, nut and plate separately.
+makerworld:
+  design_type: Original
+  model_name: OOBB screw and nut adapters
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB screw and nut adapters · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_2.3mf
+    name: OOBB screw and nut adapters · 10–14
+    description: Catalogue plates 10–14. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+description: Seven fastener types, a shared over-cap and a two-sided M2.5 installation
+  example.
+slice_validation:
+- file: working.3mf
+  sha256: 0322a74c607f976b77f5e686ba7f3abd15e9d61b3ad9c3389be13a47b0eed800
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 97878
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 138907
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 115857
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 135691
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 97690
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 131032
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 100887
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 122092
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 219381
+    warnings: ''
+    pause_after_mm: []
+- file: working_2.3mf
+  sha256: a696a1bf5051614d1561d438a738bf81e0f5858c7d3e9426655263f6dc5f5e62
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 226262
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 102566
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 254539
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 153965
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 402122
+    warnings: ''
+    pause_after_mm: []

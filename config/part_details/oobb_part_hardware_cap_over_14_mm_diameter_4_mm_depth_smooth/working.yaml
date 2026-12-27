@@ -1,0 +1,29 @@
+kind: cap
+code: over
+title: 12 mm over-cap
+diameter: 14
+depth: 4
+mount: smooth
+roof_thickness: 1
+fit_taper: 0.075
+wall_thickness: 1
+archive: oobb_part_oomlout_oobb_hardware_screw_nut_adapter_cap_1_width_1_height_12_diameter_3_mm_depth_over_size_12_diameter_extra
+note: Print roof down. The opening narrows from 12.15 to 11.85 mm. Test the friction fit before fitting
+  a fastener.
+taxonomy:
+- oobb
+- part
+- hardware_cap
+- over
+- 14_mm_diameter
+- 4_mm_depth
+- smooth
+printed_pieces:
+- index: 1
+  role: cap
+  quantity: 1
+  slot: 1
+  plate: 1
+  name: 12 mm over-cap
+  source: 3dpr
+  step: 1

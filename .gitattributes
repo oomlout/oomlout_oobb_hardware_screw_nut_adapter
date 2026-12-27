@@ -1,0 +1,13 @@
+/parts/**/*.stl binary
+/navigation_oobb/current/**/*.stl binary
+/source_file/**/*.stl binary
+/source_file/**/*.glb binary
+*.3mf binary
+*.png binary
+*.pdf binary
+/parts/**/*.scad text eol=lf
+/parts/**/*.html text eol=lf
+/parts/**/*.csv text eol=lf
+/config/**/*.yaml text eol=lf
+/output/archive/*.html text eol=lf
+/output/archive/*.csv text eol=lf
