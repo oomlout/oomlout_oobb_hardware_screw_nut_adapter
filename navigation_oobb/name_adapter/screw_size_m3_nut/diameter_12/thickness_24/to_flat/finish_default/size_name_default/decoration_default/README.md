@@ -1,0 +1,3 @@
+# 3D files
+
+- [3dpr.stl](../../../../../../../../../scad_output/oobb_part_oomlout_oobb_hardware_screw_nut_adapter_adapter_1_width_1_height_12_diameter_24_mm_depth_m3_nut_12_mm_diameter_to_flat_extra/3dpr.stl)
