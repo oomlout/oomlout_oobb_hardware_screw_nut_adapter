@@ -3,7 +3,7 @@
 <!-- workshop:start -->
 Seat a smaller screw and nut in a larger plate opening. Choose the seat by fastener size and the cap by the required finish.
 
-[Example design](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/) · [Print project](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/working.3mf) · [Print layout](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/3dpr.stl) · [Offline guide](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+[Example design](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/) · [Print project](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/working.3mf) · [Print layout](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/3dpr.stl) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_hardware_screw_nut_adapter/parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
 
 [![the two sides of an adapter joint](showcase/in-use.jpg)](showcase/workshop.blend)
 
