@@ -1,5 +1,19 @@
 # OOBB screw and nut adapters
 
+<!-- workshop:start -->
+Seat a smaller screw and nut in a larger plate opening. Choose the seat by fastener size and the cap by the required finish.
+
+[Example design](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/) · [Print project](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/working.3mf) · [Print layout](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/3dpr.stl) · [Offline guide](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![the two sides of an adapter joint](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*The left joint is capped. The right shows the M2.5 countersunk seat with the cap alongside. The hardware and example plate are reference components.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Check the screw head and nut across flats before printing. The seat and nut holder belong on opposite sides.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [Hardware references](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/working.yaml) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 Choose a printed seat for a countersunk screw, a wood screw or a hex nut. All 12 adapters in this range take the same [14 mm smooth over-cap](parts/oobb_part_hardware_cap_over_14_mm_diameter_4_mm_depth_smooth/README.md). A flat seat rests against the work. A sleeved seat centres a smaller fastener inside an M6 clearance hole.
 
 [<img src="parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/3dpr_presentation.png" width="860" alt="Completed M2.5 joint and order of the two adapters and caps">](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/README.md)

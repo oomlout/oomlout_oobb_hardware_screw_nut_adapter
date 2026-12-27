@@ -37,3 +37,5 @@ if __name__=="__main__":
     parser.add_argument("--browser",action="store_true")
     parser.add_argument("--scad",action="store_true",help="Independently recompile published SCAD for comparison")
     main(**vars(parser.parse_args()))
+    import working_showcase
+    working_showcase.main(render=True)

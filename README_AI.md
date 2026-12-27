@@ -1,5 +1,58 @@
 # Rebuilding the hardware adapters
 
+<!-- workshop:start -->
+## Recreate the featured design
+
+[Design](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/README.md) · [Part notes](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/README_AI.md) · [Edit inputs](config/part_details/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/working.yaml) · [Resolved record](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/working.yaml) · [Populated record](parts_source/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/working.yaml)
+
+Full ID `oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate`
+
+Input | Value
+---|---
+`kind` | `kit`
+`code` | `m2_5_countersunk_and_nut`
+`diameter` | `14`
+`depth` | `6`
+`mount` | `plate`
+`note` | `Print both adapters and two caps. Supply the screw, nut and plate separately.`
+`hardware.plate.identity_source` | `https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_3_width_3_height_6_depth`
+`hardware.plate.original` | `3dpr_solidcraft.stl`
+`hardware.screw.original` | `three_d_model/model_display.glb`
+`hardware.nut.identity_source` | `https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m2_5`
+`hardware.nut.original` | `three_d_model/model_display.glb`
+
+Run from the repository root with Python 3.12 and OpenSCAD on PATH. The output goes to `build/recreate/` under this ID. This exports the committed geometry. Use the source workflow below after changing parameters.
+
+```python
+from pathlib import Path
+import subprocess
+import shutil
+
+part = Path("parts") / "oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate"
+output = Path("build") / "recreate" / part.name
+output.mkdir(parents=True, exist_ok=True)
+cad = shutil.which("openscad")
+if not cad:
+    raise FileNotFoundError("OpenSCAD")
+files = ['3dpr.scad', 'part_1/3dpr.scad', 'part_2/3dpr.scad', 'part_3/3dpr.scad', 'part_4/3dpr.scad']
+for name in files:
+    dst = output / Path(name).with_suffix(".stl")
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run([cad, "-o", str(dst), str(part / name)], check=True)
+    assert dst.stat().st_size > 84, dst
+```
+
+To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate` from the repository root. This updates published files and can also refresh shared indexes.
+
+**Check the result** — Inspect the recess, sleeve depth and thread path through the assembled stack. Keep the screw and nut references paired.
+
+[Layout SCAD](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/3dpr.scad) · [Layout STL](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/3dpr.stl) · [Printer project](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/working.3mf) · [Plate assignments](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/plates.yaml) · [Assembly PDF](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/assembly/assembly_instructions.pdf) · [First of 4 indexed pieces](parts/oobb_part_hardware_kit_m2_5_countersunk_and_nut_14_mm_diameter_6_mm_depth_plate/part_1/)
+
+## Rebuild the documentation
+
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+<!-- workshop:end -->
+
 Use the [size selector](readme.md) for printing. This repository preserves the original archive and publishes a smaller active range for fasteners missing from [OOBB cosmetic adapters v5](https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5).
 
 ## Rebuild

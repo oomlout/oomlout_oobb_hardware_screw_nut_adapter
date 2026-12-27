@@ -1,5 +1,9 @@
 # M2.5 countersunk / M6 sleeve
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
+<!-- workshop:end -->
+
 [All sizes](../../readme.md) · [Editable P1S project](working.3mf) · [STL](3dpr.stl) · [OpenSCAD](3dpr.scad) · [Plate settings](plates.yaml)
 
 [![M2.5 countersunk / M6 sleeve](3dpr_presentation.png)](3dpr.png)
